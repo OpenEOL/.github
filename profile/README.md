@@ -1,6 +1,6 @@
 # OpenEOL
 
-OpenEOL is a Python framework for end-of-line (EOL) test stations. It connects to DAQ devices, PLCs, barcode scanners and other equipment, runs analyses from pass/fail checks to signal processing, and logs results to a database and structured files. It is developed by the Laboratory for Dynamics of Machines and Structures (LADISK), Faculty of Mechanical Engineering, University of Ljubljana, with MAHLE and Domel.
+OpenEOL is a Python framework for end-of-line (EOL) test stations. It connects to DAQ devices, PLCs, barcode scanners and other equipment, runs analyses from pass/fail checks to signal processing, and logs results to a database and structured files. It is developed by the Laboratory for Dynamics of Machines and Structures (LADISK, www.ladisk.si), Faculty of Mechanical Engineering, University of Ljubljana, with MAHLE and Domel.
 
 ## Status
 
